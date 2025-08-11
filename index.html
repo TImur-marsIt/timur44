@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flexbox Layout</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      background-color: #2c3e50;
+      margin: 0;
+      padding: 0;
+    }
+    .container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 20px;
+    }
+    .top-buttons {
+      display: flex;
+      gap: 15px;
+      margin-bottom: 20px;
+    }
+    .btn {
+      background-color: red;
+      color: white;
+      padding: 5px 15px;
+      border-radius: 15px;
+      font-size: 14px;
+    }
+    .images {
+      display: flex;
+      justify-content: space-around;
+      width: 100%;
+      max-width: 800px;
+      margin-bottom: 20px;
+    }
+    .center-title {
+      background-color: black;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 15px;
+      font-weight: 600;
+      margin-bottom: 20px;
+    }
+    .bottom-boxes {
+      display: flex;
+      gap: 20px;
+      justify-content: center;
+    }
+    .box {
+      background-color: red;
+      padding: 10px;
+      border-radius: 15px;
+      width: 300px;
+    }
+    .box p {
+      background-color: lime;
+      padding: 10px;
+      border-radius: 5px;
+      font-size: 12px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="top-buttons">
+      <div class="btn">Display:flex;</div>
+      <div class="btn">Display:none;</div>
+      <div class="btn">Display:block;</div>
+      <div class="btn">Display:inline;</div>
+    </div>
+    <div class="images">
+      <img src="https://opspl.com/wp-content/uploads/2019/04/Flexbox.jpg" alt="" width="300" >
+      <img src="https://i.ytimg.com/vi/phWxA89Dy94/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLD8dkitze4y7gUX4rsxSiXVM0-ECA" alt="" width="300">
+    </div>
+    <div class="center-title">FlexBox</div>
+    <div class="bottom-boxes">
+      <div class="box">
+        <p>CSS Flexbox — это технология для создания сложных гибких макетов за счёт правильного размещения элементов на странице.</p>
+      </div>
+      <div class="box">
+        <p>Flexbox, web-dizayn jarayonini sodda qiladi va elementlarni dinamik tarzda joylashuvini boshqarishga yordam beradi. Bu esa veb sayt yoki ilovalarni yaratishni va ularga moslashtirish jarayonini yengillashtiradi.</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>
